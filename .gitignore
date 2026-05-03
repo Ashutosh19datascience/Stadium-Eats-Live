@@ -1,0 +1,23 @@
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Environment variables (keep sensitive data local)
+.env
+**/.env
+
+# Build outputs
+dist/
+**/dist/
+
+# Vite cache
+.vite/
+**/.vite/
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
